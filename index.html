@@ -49,6 +49,8 @@
   .ways{ display:grid; gap:10px; margin:0; padding:0; list-style:none; }
   .ways li{ padding:12px 14px; border:1px solid var(--rule); }
   .ways b{ display:block; font-weight:900; }
+  .steps{ margin:0; padding-left:1.3em; display:flex; flex-direction:column; gap:8px; max-width:36em; }
+  .steps b{ font-weight:900; }
   .cta{ display:inline-block; padding:14px 18px; background:var(--ink); color:var(--paper); text-decoration:none; font-weight:900; overflow-wrap:anywhere; }
   footer{ padding:48px 0 72px; }
   footer h2{ font-size:clamp(40px, 9vw, 72px); }
@@ -168,6 +170,16 @@
       <li><b>Claude Code</b>It works inside the files on your computer and builds things for you.</li>
       <li><b>Claude in Chrome</b>It uses your browser and clicks through websites for you.</li>
     </ul>
+    <p class="label">How to ask Claude for things</p>
+    <p class="note">It's not a search engine. Go in with a clear intention of what you want at the end.</p>
+    <ol class="steps">
+      <li><b>Give it the outcome.</b> What you want to end up with, in plain words. Don't tell it how.</li>
+      <li><b>Say "Make me a plan."</b> Before it builds anything. Same for research: ask what the plan is and what it needs to pull in.</li>
+      <li><b>Read the plan.</b> Where you know something it doesn't, tell it and get the plan changed.</li>
+      <li><b>Ask "What are the holes in this plan?"</b> Keep the good ideas and tell it to skip the rest.</li>
+      <li><b>Then say go.</b> Leave it to do the job.</li>
+    </ol>
+    <p class="note">When it's finished, ask: "What can we make better?"</p>
     <p class="week"><b>This week:</b> do Part 1 of the setup guide. It takes 5 minutes.</p>
     <p><a class="cta" href="https://how-to-elevate.github.io/claude-setup-guide/">Open the Claude setup guide</a></p>
     <p class="note">how-to-elevate.github.io/claude-setup-guide</p>
